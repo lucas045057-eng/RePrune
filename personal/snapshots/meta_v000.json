@@ -1,0 +1,16 @@
+{
+  "version": "v000",
+  "timestamp": "2026-12-04 16:34:26",
+  "intent_sha256_short": "91be5be054a4",
+  "skills_rule_count": 2,
+  "passed_cases": 1,
+  "total_cases": 2,
+  "pass_rate": 50.0,
+  "avg_score_pct": 78.6,
+  "case_pass_map": {
+    "note_01_rag_intro": true,
+    "note_02_ai_hype_trap": false
+  },
+  "regressions": [],
+  "note": "v000 个人知识库初始基线（1通过1失败示例）"
+}
